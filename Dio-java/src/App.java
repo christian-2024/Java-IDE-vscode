@@ -18,8 +18,7 @@ public class App {
         } else if (wage >= 1100 && wage <= 2500) {
             impost = 0.10F * wage;
             System.out.println("Valor do salário é: " + wage);
-        }
-        if (wage > 2501) {
+        } else {
             impost = 0.15F * wage;
             System.out.println("Valor do salário é: " + wage);
         }
